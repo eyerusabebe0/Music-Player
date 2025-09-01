@@ -1,0 +1,49 @@
+*{margin-bottom: 15px;}
+body{padding: 0;
+margin: 0;
+font-family: sans-serif;
+min-height: 100vh;
+background: linear-gradient(350deg,blue,pink);
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;}
+
+.container{max-width: 400px;
+width: 100%;
+background-color: white;
+border-radius: 30px;
+padding: 30px;
+text-align: center;
+}
+
+h1{font-size: 40px;
+color: pink;
+}
+
+.songText{color: black;
+font-size: 20px;
+font-weight: bold;}
+
+
+
+
+
+.icon {
+  font-size: 30px;
+  background-color: rgb(204, 35, 64);
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+color: white;
+  
+}
+
+.icon:hover{transform: scale(1.08);}
+
+.flex{display: flex;
+align-items: center;
+justify-content: center;
+gap: 10px;}
